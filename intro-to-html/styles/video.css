@@ -1,0 +1,84 @@
+.thumbnail{
+  width: 100%;
+  
+}
+
+
+
+.vidio_title{
+ 
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 18px;
+  margin-bottom: 10px;
+}
+
+
+
+.vidio_info{
+  
+  margin-left: 10px;
+ 
+}
+.profile_picture{
+  width: 36px;
+  border-radius: 50px;
+}
+.vidio_info-grid{
+  display: grid;
+  grid-template-columns: 50px 1fr;
+  margin-top: 10px;
+}
+
+.vidio_auther{
+  font-size: 12px;
+  color: rgb(96, 96, 96);
+  margin-bottom: 6px;
+}
+
+.vidio_status{
+  font-size: 12px;
+  color: rgb(96, 96, 96);
+}
+
+
+.vidio_grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 12px;
+  row-gap: 20px;
+}
+
+@media (max-width:750px){
+  .vidio_grid{
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min -width:1000px)
+{
+  .vidio_grid{
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+
+.thumbnail_row{
+ margin-bottom: 8px;
+  position: relative;
+
+}
+.vidio_time{
+  font-family: roboto,arial;
+  font-size: 12px;
+  font-weight: 500;
+  padding-left: 4px;
+  padding-right: 4px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  border-radius: 2px;
+  background-color: black;
+  color: white;
+  position: absolute;
+  bottom: 10px;
+  right: 8px;
+}
